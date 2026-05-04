@@ -1,0 +1,19 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Build artifacts
+build/
+
+# Logs
+error.log
+
+# ZIP deliverables
+*.zip
+
+# IDE / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,52 @@
+Loading default dataset...
+Loaded 10 buildings from buildings.csv
+Loaded 10 paths from paths.csv
+
+===== USM Campus Navigation =====
+1. Add Building
+2. Add Path
+3. View All Buildings
+4. View All Paths
+5. Find Shortest Path
+6. Update Path
+7. Remove Path
+8. Remove Building
+9. Save Data
+10. Load Data
+11. View Location on Map
+12. Exit
+Enter choice: Enter building name to view on map: 
+================================================================================
+|                                USM Campus Map                                |
+================================================================================
+|                                                                              |
+|     Athletic Center                                 M.M. Roberts Stadium     |
+|                                               |                                |
+|     Johnson Science Tower                           International Center     |
+|                                               |                                |
+| [1;32m[-> Lake Byron <-][0m                                                          |
+|                                               |                                |
+|                              Bond Hall                                       |
+|                                               |                  |           |
+|     All-American Rose Garden                  |                  |           |
+|                                               |                  |           |
+|                              College Hall                                    |
+|                                                                  |           |
+|     Hattiesburg Hall                       Lucas Administration Building     |
+|                                                                              |
+================================================================================
+
+===== USM Campus Navigation =====
+1. Add Building
+2. Add Path
+3. View All Buildings
+4. View All Paths
+5. Find Shortest Path
+6. Update Path
+7. Remove Path
+8. Remove Building
+9. Save Data
+10. Load Data
+11. View Location on Map
+12. Exit
+Enter choice: Exiting...

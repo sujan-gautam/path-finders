@@ -1,0 +1,11 @@
+Source,Destination,Distance
+Lucas Administration Building,College Hall,150
+Lucas Administration Building,Hattiesburg Hall,250
+College Hall,Lake Byron,300
+Hattiesburg Hall,Bond Hall,200
+Bond Hall,International Center,400
+International Center,Johnson Science Tower,100
+Lake Byron,All-American Rose Garden,120
+All-American Rose Garden,Athletic Center,350
+Athletic Center,M.M. Roberts Stadium,500
+Lucas Administration Building,Johnson Science Tower,600

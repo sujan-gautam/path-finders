@@ -1,0 +1,64 @@
+Loading default dataset...
+Loaded 10 buildings from buildings.csv
+Loaded 10 paths from paths.csv
+
+===== USM Campus Navigation =====
+1. Add Building
+2. Add Path
+3. View All Buildings
+4. View All Paths
+5. Find Shortest Path
+6. Update Path
+7. Remove Path
+8. Remove Building
+9. Save Data
+10. Load Data
+11. View Location on Map
+12. Exit
+Enter choice: Enter start building: Enter end building: 
+Shortest Path from Johnson Science Tower to Athletic Center:
+Johnson Science Tower -> Lucas Administration Building -> College Hall -> Lake Byron -> All-American Rose Garden -> Athletic Center
+Total Distance: 1520
+
+=======================================================
+                  DIRECTIONAL ROUTE                    
+=======================================================
+
+  [1;32m[START][0m       ::: Johnson Science Tower
+                 |
+                 |-- Walk 600 ft
+                 v
+  [1;33m[WAYPOINT][0m    ::: Lucas Administration Building
+                 |
+                 |-- Walk 150 ft
+                 v
+  [1;33m[WAYPOINT][0m    ::: College Hall
+                 |
+                 |-- Walk 300 ft
+                 v
+  [1;33m[WAYPOINT][0m    ::: Lake Byron
+                 |
+                 |-- Walk 120 ft
+                 v
+  [1;33m[WAYPOINT][0m    ::: All-American Rose Garden
+                 |
+                 |-- Walk 350 ft
+                 v
+  [1;31m[DESTINATION][0m ::: Athletic Center
+
+=======================================================
+
+===== USM Campus Navigation =====
+1. Add Building
+2. Add Path
+3. View All Buildings
+4. View All Paths
+5. Find Shortest Path
+6. Update Path
+7. Remove Path
+8. Remove Building
+9. Save Data
+10. Load Data
+11. View Location on Map
+12. Exit
+Enter choice: Exiting...
